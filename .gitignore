@@ -10,3 +10,4 @@ backups/
 .DS_Store
 
 .zcode/
+.trae-html-share-packages/
